@@ -12,7 +12,7 @@ const files = new Map()
 const read = path => readFileSync(new URL(path, import.meta.url), "utf8")
 
 files.set(helper, read("session-close.mjs"))
-for (const plugin of ["shell-unread", "close-and-archive"]) {
+for (const plugin of ["close-and-archive", "recent-projects"]) {
   const dir = `plugins/${plugin}`
   const entry = read(`${dir}/init.ts`)
     .replace('"__NODE__"', () => JSON.stringify(node))
@@ -33,4 +33,4 @@ for (const [path, content] of pending) {
   mkdirSync(dirname(path), { recursive: true })
   writeFileSync(path, content, { flag: "wx" })
 }
-console.log("Both plugins installed. Review and enable them in Settings → Extensions → Plugins.")
+console.log("Plugins installed. Review and enable them in Settings → Extensions → Plugins.")

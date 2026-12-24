@@ -1,0 +1,6 @@
+id = "recent-projects"
+name = "Recent Projects"
+description = "Open a new draft in one of the four projects where you most recently started a session."
+version = "1.0.1"
+contract = "1.22"
+entry = "init.ts"

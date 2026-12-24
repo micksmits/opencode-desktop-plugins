@@ -197,8 +197,7 @@ try {
   if (!/^ses_[A-Za-z0-9]+$/.test(id) || !directory?.startsWith("/")) throw Error("Invalid session")
   const session = api(route).data
   if (session.id !== id || session.location.directory !== directory) throw Error("Session moved")
-  api(route, "patch", { archived: true })
-  notes.push("Archived")
+  if (!session.time.archived) throw Error("Session is not archived")
   if (active()) {
     api(`${route}/interrupt`, "post")
     for (let n = 0; n < 10 && active(); n++) await wait(500)
