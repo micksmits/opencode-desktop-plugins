@@ -1,0 +1,7 @@
+id = "close-and-archive"
+name = "Close and Archive"
+version = "1.0.0"
+contract = "1.22"
+entry = "init.ts"
+description = "Archive closed local tabs, interrupt their work, stop servers, and discard session changes, branches and open PRs in dedicated worktrees. Reopen within 8 seconds to cancel."
+capabilities = ["process"]

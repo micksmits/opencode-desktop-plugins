@@ -1,0 +1,6 @@
+id = "shell-unread"
+name = "Shell Unread"
+version = "1.0.0"
+contract = "1.22"
+entry = "init.ts"
+description = "Mark unread replies in local sessions while background jobs keep the sidebar spinner running."
